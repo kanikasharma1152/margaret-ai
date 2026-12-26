@@ -2,6 +2,14 @@
 
 **An Empathy-Driven Elderly Care Communication Training Simulator**
 
+## Live Demo & Repository Links
+- **Live Web App (Frontend — Vercel):** https://margaret-ai-bu1h.vercel.app
+- **Live Backend API Docs (Render FastAPI):** https://margaret-ai-cide.onrender.com/docs
+- **Health Check:** https://margaret-ai-cide.onrender.com/api/health
+- **GitHub Repository:** https://github.com/kanikasharma1152/margaret-ai
+
+> *Note: Render free-tier backend may take ~30 seconds to wake up on the very first request after idling.*
+
 Margaret AI is a complete, full-stack conversational training web application designed for elderly care education. Students speak or type with **Margaret Holloway**, an entirely fictional 82-year-old retired village florist experiencing mild memory loss who is reluctant to take a shower.
 
 The objective is **not** to convince Margaret to shower. The simulator evaluates **communication, empathy, active listening, consent, and personal dignity**—and explicitly rewards respecting Margaret's right to refuse.

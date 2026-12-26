@@ -1,0 +1,29 @@
+MARGARET AI - INTERNSHIP ASSESSMENT SUBMISSION
+================================================
+
+Project Title:
+Margaret AI – Human-Centred Care Communication Simulator
+
+Live Web App (Frontend - Vercel):
+https://margaret-ai-bu1h.vercel.app
+
+Live Backend API & Swagger Docs (Render - FastAPI):
+https://margaret-ai-cide.onrender.com/docs
+
+Backend Health Check:
+https://margaret-ai-cide.onrender.com/api/health
+
+GitHub Repository:
+https://github.com/kanikasharma1152/margaret-ai
+
+Note: The free-tier Render backend may take ~30 seconds to wake up on the first request after idling.
+
+Key Files Included:
+- README.md              : Complete project overview, features, setup, testing, and deployment guide
+- DESIGN.md              : Architecture, design choices, limitations, cost structure, and roadmap
+- DEMO_SCRIPT.md         : 3-minute walkthrough script
+- backend/               : FastAPI REST API, modular conversation engine, memory, behaviour, distress detection, feedback, and 14 pytest tests
+- frontend/              : React + TypeScript + Vite + Tailwind CSS UI, editorial photography, voice controls, light/dark themes, and 5 Vitest tests
+- start-margaret-ai.bat  : One-click Windows local launcher
+- render.yaml            : Render backend deployment configuration
+- vercel.json            : Vercel frontend deployment configuration
